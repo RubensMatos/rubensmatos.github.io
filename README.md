@@ -25,3 +25,9 @@ Para usar URL principal `https://rubensmatos.github.io/`, o repositorio precisa 
 `rubensmatos.github.io`
 
 Com esse nome, basta subir os arquivos na branch `main` que o Pages publica automaticamente.
+
+## Rastreamento
+
+- A página usa a tag Google Ads existente `AW-17081111894` com Consent Mode.
+- O contêiner `GTM-WBKXXHR9` foi registrado para integração futura, mas não é carregado nesta versão para evitar rastreamento paralelo ou dupla contagem.
+- Antes de uma migração para GTM, valide as tags e os acionadores do contêiner e então remova a implementação equivalente do `gtag.js`.
