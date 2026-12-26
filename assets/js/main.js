@@ -105,7 +105,11 @@
       };
       sendEvent("whatsapp_click", payload);
       if (getConsent() === "granted") {
-        window.gtag?.("event", "conversion", { send_to: "AW-17081111894/5S1mCMff1tIaENaq9NA_", event_id: eventId });
+        window.gtag?.("event", "conversion", {
+          send_to: "AW-18656893044/M1WYCJrb5tQdEPSwpsBF",
+          event_id: eventId,
+          transport_type: "beacon"
+        });
       }
     });
   });
